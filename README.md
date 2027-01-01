@@ -102,6 +102,19 @@ Please read these before you rely on it.
 - **It only helps if the steps stay apart.** If one AI session both reads the web and writes the wiki, the planted text is already in its memory and the gate gives little protection. Use a separate agent for reading, or start a new chat for writing. The script cannot enforce that. Your tool's permissions can.
 - **It has been tested on sample attacks by its makers and by AI reviewers.** It has not had a professional security audit.
 
+## Related work
+
+The idea behind this tool is not new. These came first and are worth reading.
+
+- **[The Dual LLM pattern](https://simonwillison.net/2023/Apr/25/dual-llm-pattern/)** by Simon Willison (2023) proposes keeping the AI that reads untrusted text apart from the AI that can act.
+- **[Defeating Prompt Injections by Design](https://arxiv.org/abs/2503.18813)** (2025) shows a gap in that pattern and offers a stronger design called CaMeL.
+- **[Design Patterns for Securing LLM Agents against Prompt Injections](https://arxiv.org/abs/2506.08837)** (2025) compares six designs and recommends combining them.
+- **[secure-llm-wiki](https://github.com/NicoBleh/secure-llm-wiki)** by Nico Bleh (2026) is a complete wiki system built to resist planted instructions. It includes trust levels, quarantine and a second AI model as reviewer. Look there first if you want a full system.
+
+This tool is smaller. It is one script with nothing to install and no AI inside the check, for people who already have a wiki and want a gate in front of it.
+
+It is also weaker than the strict Dual LLM pattern. There, the AI that can act never sees free text from the reading AI. Here, the writing AI does see the text of accepted notes, so the warnings under Limits matter.
+
 ## Tests
 
 ```bash
