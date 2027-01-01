@@ -1,0 +1,7 @@
+config.json
+private-patterns.txt
+inbox/
+accepted/
+quarantine/
+try-accepted/
+__pycache__/

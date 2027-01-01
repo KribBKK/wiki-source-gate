@@ -1,0 +1,7 @@
+{
+  "sources": [
+    {"domain": "example.org", "subdomains": true},
+    {"domain": "news.example.com"}
+  ],
+  "scripts": ["LATIN"]
+}

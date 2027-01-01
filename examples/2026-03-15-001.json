@@ -1,0 +1,11 @@
+{
+  "source_url": "https://www.example.org/news/library-opens",
+  "title": "New library opens in Rivertown",
+  "publisher": "Example News",
+  "published": "2026-03-14",
+  "retrieved": "2026-03-15",
+  "claims": [
+    "Rivertown opened a public library with 42,000 books on 14 March 2026.",
+    "The library did not receive state funding."
+  ]
+}
